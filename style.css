@@ -1,0 +1,40 @@
+/* Stile semplice, leggibile, senza font o script esterni (nessun tracciamento) */
+:root {
+  --bg: #fbfaf7;
+  --fg: #1f2330;
+  --muted: #5b6070;
+  --accent: #4b3fa8;
+  --line: #e4e1d8;
+  --card: #ffffff;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 1.5rem; padding-bottom: 1rem; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: baseline; justify-content: space-between; border-bottom: 1px solid var(--line); }
+header .brand { font-weight: 700; letter-spacing: .02em; color: var(--fg); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .95rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+main { padding-top: 2rem; padding-bottom: 3rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .5rem; }
+h2 { font-size: 1.3rem; margin: 2.2rem 0 .5rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+p, li { max-width: 68ch; }
+a { color: var(--accent); }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.25rem; margin: 1.25rem 0; }
+.meta { color: var(--muted); font-size: .95rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--line); }
+th { background: #f1eee6; }
+footer { padding-top: 1.25rem; padding-bottom: 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+footer a { color: var(--muted); }
+.lang { font-size: .9rem; }
+@media (max-width: 560px) { html { font-size: 16px; } th, td { padding: .45rem .35rem; } }
